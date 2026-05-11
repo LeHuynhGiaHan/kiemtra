@@ -1,0 +1,218 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Index - Smart But Casual</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+        }
+
+        #wrapper {
+            width: 1100px;
+            margin: 0 auto;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .top-bar {
+            background-color: #7d6e66;
+            height: 25px;
+        }
+
+        nav {
+            background-color: #007054;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+            nav a {
+                color: #004d3a;
+                text-decoration: none;
+                font-weight: bold;
+                font-size: 14px;
+                margin: 0 45px;
+            }
+
+        .banner {
+            background-color: #e8e0d5;
+            display: flex;
+            align-items: stretch;
+            padding: 0;
+            height: 450px; 
+        }
+
+        .banner-left {
+            width: 40%;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+           
+            .banner-left img {
+                height: 100%;
+                width: auto;
+                object-fit: contain;
+                display: block;
+            }
+
+        .banner-right {
+            width: 60%;
+            background-color: #f0f8ff;
+            padding: 40px 60px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+            .banner-right h1 {
+                color: #4a708b;
+                font-size: 48px;
+                margin: 0;
+                font-family: "Times New Roman", Times, serif;
+            }
+
+            .banner-right h2 {
+                font-size: 20px;
+                margin: 10px 0;
+                font-weight: bold;
+            }
+
+            .banner-right p {
+                font-size: 14px;
+                line-height: 1.6;
+                text-align: justify;
+                margin-bottom: 30px;
+                color: #333;
+            }
+
+        .btn-holder {
+            text-align: center;
+        }
+
+        .shop-btn {
+            display: inline-block;
+            border: 1px solid #333;
+            padding: 12px 30px;
+            text-decoration: none;
+            color: #333;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 28px;
+            font-family: "Times New Roman", Times, serif;
+            margin: 30px auto;
+            width: 95%;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 10px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 0 30px;
+        }
+
+        .product-item {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+           
+            .product-item img {
+                width: 100%;
+                height: 350px;
+                object-fit: cover; 
+                background-color: #ebebeb;
+                display: block;
+            }
+
+            .product-item p {
+                font-size: 14px;
+                font-style: italic;
+                font-weight: bold;
+                margin-top: 12px;
+            }
+
+        .map-container {
+            padding: 0 30px;
+        }
+
+            .map-container img {
+                width: 100%;
+                border: 1px solid #ccc;
+            }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #2e7d32;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="wrapper">
+        <div class="top-bar"></div>
+        <nav>
+            <a href="#">HOME</a>
+            <a href="#">MEN</a>
+            <a href="#">WOMAN</a>
+            <a href="#">KIDS</a>
+            <a href="#">CONTACT</a>
+        </nav>
+
+        <div class="banner">
+            <div class="banner-left">
+                <img src="Images/banner_img.jpg" alt="Model">
+            </div>
+            <div class="banner-right">
+                <h1>Smart But Casual</h1>
+                <h2>Start your shopping here...</h2>
+                <p>
+                    Pellentesque neque leo, dictum sit amet accumsan non, dignissim ac mauris. Mauris rhoncus, lectus tincidunt tempus aliquam, odio libero tincidunt metus, sed euismod elit enim ut mi. Nulla porttitor et dolor sed condimentum. Praesent porttitor lorem dui, in pulvinar enim rhoncus vitae. Curabitur tincidunt, turpis ac lobortis hendrerit, ex elit vestibulum est, at faucibus erat ligula non neque. Pellentesque neque leo, dictum sit amet accumsan non, dignissim ac mauris. Mauris rhoncus, lectus tincidunt tempus aliquam, odio libero tincidunt metus, sed euismod elit enim ut mi. Nulla porttitor et dolor sed condimentum. Praesent porttitor lorem dui, in pulvinar enim rhoncus vitae. Curabitur tincidunt, turpis ac lobortis hendrerit, ex elit vestibulum est, at faucibus erat ligula non neque.
+                </p>
+                <div class="btn-holder">
+                    <a href="#" class="shop-btn">SHOP COLLECTION NOW</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-title">Latest Products</div>
+
+        <div class="product-grid">
+            <!-- Tất cả các ảnh giờ đây sẽ có kích thước bằng nhau nhờ CSS cố định height -->
+            <div class="product-item"><img src="Images/l2.jpg"><p>Neque porro</p></div>
+            <div class="product-item"><img src="Images/l4.jpg"><p>Neque porro</p></div>
+            <div class="product-item"><img src="Images/p3.jpg"><p>similique sunt</p></div>
+            <div class="product-item"><img src="Images/p4.jpg"><p>similique sunt</p></div>
+
+            <div class="product-item"><img src="Images/p5.jpg"><p>Neque porro</p></div>
+            <div class="product-item"><img src="Images/p6.jpg"><p>Neque porro</p></div>
+            <div class="product-item"><img src="Images/p7.jpg"><p>similique sunt</p></div>
+            <div class="product-item"><img src="Images/p8.jpg"><p>similique sunt</p></div>
+        </div>
+
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6632.506483317928!2d151.263862!3d-33.779958!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b12abc7edcbeb07%3A0x5017d681632bfc0!2sManly%20Vale%20New%20South%20Wales%202093%2C%20%C3%9Ac!5e0!3m2!1svi!2sin!4v1652866371849!5m2!1svi!2sin" width="100%" height="100%"></iframe>        </div>
+
+        <footer>
+            © 2022 Thiết kế quản trị website CN20CD!
+        </footer>
+    </div>
+
+</body>
+</html>
